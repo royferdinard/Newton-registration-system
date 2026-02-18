@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <meta name="description" content="school system for registering student, workers , courses and non-staff members">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Newton institute of technology</title>
+    <link rel="stylesheet" href="signup.css">
+
+</head>
+<body>
+
+    <div class="loader-container">
+        
+        <div class="load-progress">
+            <div class="progress"><h1 class="percent"></h1></div>
+        </div>
+    </div>
+
+    <div class="page-content">
+        <header>
+            <a href="index.css">Login</a>
+        </header>
+        <div class="login-form">
+            <form action="login.php" method="post" id="login">
+                <h1><i class="fa-solid fa-graduation-cap"></i>&nbsp;NIT system</h1>
+                <input type="text" name="fullname"class="fullname" id="fullname" placeholder="Fullname" minlength="3" required>
+                <input type="email" class="email" name="email" id="email" placeholder="Enter email" required>
+                <input type="password" class="password" name="password" id="password" placeholder="Password" required>
+                  <input type="password" class="password" name="password" id="password" placeholder="Confirm Password" required>
+                <button type="submit" onclick="dosubmit()">Signup</button>
+            </form>
+        </div>
+    </div>
+    <script src="signup.js"></script>
+</body>
+</html>
